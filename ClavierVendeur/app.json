@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Clavier AZ+",
+    "slug": "clavier-az",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "experiments": {
+      "reactNativeBridge": true
+    },
+    "android": {
+      "package": "mg.fahasoavana.clavieraz",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "mg.fahasoavana.clavieraz"
+    }
+  }
+}
